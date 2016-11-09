@@ -1,4 +1,4 @@
-ChatWork API wrapperをakkaでつくってhubotと接続しやすくする
+ChatWork API wrapperをakkaで。BOTフレームワークっぽくしていく。
 
 * どこで動かす?
   - GAE -> お金かかる -> いろんなアプリごちゃまぜていこうかな
